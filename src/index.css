@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@property --gradient-angle {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 135deg;
+}
+
+@theme {
+  --font-montserrat-alternates: "Montserrat Alternates", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+  --font-ubuntu: "Ubuntu", sans-serif;
+}
+
+@layer utilities {
+  .gradient-submit {
+    background: linear-gradient(var(--gradient-angle), rgb(148, 134, 255), #286cff);
+    transition: all 0.4s, --gradient-angle 0.5s;
+  }
+  
+  .gradient-submit:hover {
+    --gradient-angle: 280deg;
+  }
+  
+  .gradient-cancel {
+    background: linear-gradient(var(--gradient-angle), rgb(255, 79, 79), rgb(214, 33, 20));
+    transition: all 0.4s, --gradient-angle 0.5s;
+  }
+  
+  .gradient-cancel:hover {
+    --gradient-angle: 280deg;
+  }
+  
+  .gradient-delete {
+    background: linear-gradient(var(--gradient-angle), rgb(255, 79, 79), rgb(214, 33, 20));
+    transition: all 0.4s, --gradient-angle 0.5s;
+  }
+  
+  .gradient-delete:hover {
+    --gradient-angle: 280deg;
+  }
+  
+  .gradient-edit {
+    background: linear-gradient(var(--gradient-angle), rgb(89, 117, 255), rgb(93, 35, 252));
+    transition: all 0.4s, --gradient-angle 0.5s;
+  }
+  
+  .gradient-edit:hover {
+    --gradient-angle: 280deg;
+  }
+  
+  .gradient-move {
+    background: linear-gradient(var(--gradient-angle), #15f0a7, #15b4bd);
+    transition: all 0.4s, --gradient-angle 0.5s;
+  }
+  
+  .gradient-move:hover {
+    --gradient-angle: 280deg;
+  }
+}
